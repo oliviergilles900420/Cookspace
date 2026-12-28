@@ -1,7 +1,5 @@
 # Privacy policy: MyCookspace
 
-Draft for review. Replace the bracketed items before publishing.
-
 Last updated: 28/12/2026
 
 MyCookspace is a personal recipe app. It helps you save recipes, plan the week, keep a shopping list, and track what's in your freezer and pantry. This policy explains what data the app handles and why.
@@ -42,7 +40,7 @@ We do not share your data with anyone else.
 
 ## Your choices
 
-- **Delete your account** from the Account screen. This removes your sign-in. If you're the only member of a cookspace, its recipes, plan, list and stock are deleted too. Photos in storage are not yet removed by the app: [say whether you will remove them manually on request].
+- **Delete your account** from the Account screen. This removes your sign-in. If you're the only member of a cookspace, its recipes, plan, list and stock are deleted too. Photos in storage are not yet removed by the app: Photos in storage are not removed automatically when you delete your account. To have your photos removed, email olgi@scem.be and we will delete them..
 - **Leave a cookspace** from the Account screen. Its data stays for the other members.
 - **Permissions:** the app asks for camera and photo library access only when you use those features. You can turn them off in the device settings.
 
